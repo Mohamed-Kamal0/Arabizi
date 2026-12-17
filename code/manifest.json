@@ -1,0 +1,41 @@
+{
+  "schema": 10,
+  "origin": {
+    "rare": {
+      "step": 19257,
+      "updates": 19257,
+      "nll": 0.05358922581139216,
+      "seconds": 6084.54,
+      "base_nll": 0.06532127784039499
+    },
+    "matched": {
+      "step": 15653,
+      "updates": 15653,
+      "nll": 0.05718932349059054,
+      "seconds": 4867.26,
+      "base_nll": 0.06532127784039499
+    }
+  },
+  "baseline": {
+    "CER": 0.02900693176707146,
+    "WER": 0.0806093243955713,
+    "exact": 0.008928571428571428,
+    "edits": 8771,
+    "chars": 302376,
+    "docs": 224
+  },
+  "cache": {
+    "train.bin": 616012,
+    "validation.bin": 5191
+  },
+  "files": {
+    "matched.pt": "fbf9b417ed43a5701547e8a3d131d3591bbb3637afe0ee420bb1de0e3c9b3468",
+    "rare.pt": "7f704f9ca58373d9309e465a8cc42a8f3ab4823c53d6b22879ae83a7087fc487",
+    "test.csv": "9e48df782894191a6669e2990dccc782a1e311385684dfbf7bad03b56116fa5c",
+    "sample_submission.csv": "419a455e72462dc93b4e48cfb400f98e5624e2a1cf3a70da5d1f90b2134adaf4",
+    "stage2_indic.csv": "e56f952a6ed9f352680b5c5631914ccbef4fe90774a3e26e4678aa7dbe925275",
+    "dev.json": "a901d8a2e19fc86cc9eb5be83305a9c392bdd22dc68028bbc05457e35e3acf9d",
+    "train.bin": "d4e72d14a3e97f719decb893233ff32f24685dbd3cc8530e8b8945ab41c6d6ce",
+    "validation.bin": "adde35ae5e6ebe9055955fd89ee37e3564eae2d9adf621f022083533149a475d"
+  }
+}

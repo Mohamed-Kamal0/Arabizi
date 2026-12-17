@@ -1,0 +1,41 @@
+{
+  "experiment_id": "optimized_cnn_cleaned",
+  "epoch": 1,
+  "global_step": 20292,
+  "train_loss": 0.76734,
+  "val_loss": 0.11736,
+  "epoch_seconds": 23839.52,
+  "peak_gpu_mb": 5868.19,
+  "model": "model_05_base.pt",
+  "sha256": "3bbf61b6951c903b29e8a0790bda3d12854746f0eeb78d6771f101775fc0a9dd",
+  "parameters": 25794978,
+  "source_vocab": 206,
+  "target_vocab": 154,
+  "initialized_from": "random_scratch (no pretrained model, model_sources=[])",
+  "kaggle_kernel": "mohamedkamal00/character-cnn-with-cleaned",
+  "kaggle_url": "https://www.kaggle.com/code/mohamedkamal00/character-cnn-with-cleaned",
+  "kernel_sources": [
+    "mohamedkamal00/00-advanced-data-cleaning"
+  ],
+  "model_sources": [],
+  "execution_mode": "recommended",
+  "stop_reason": "Stopped after epoch 1 (6.62 hours on 2xT4) because the full planned 16+3 epoch schedule over ~6.2M segments exceeded Kaggle's single-session runtime limit; subsequent training resumed from this saved checkpoint in experiments/models/model_05.pt.",
+  "decoding_config": {
+    "beam_size": 1,
+    "length_penalty": 0.6,
+    "phonetic_rerank_weight": 0.0
+  },
+  "val_metrics": {
+    "rows": 51652,
+    "char_edits": 2346239,
+    "ref_chars": 69779224,
+    "word_edits": 1269628,
+    "ref_words": 12047002,
+    "exact_matches": 346,
+    "CER": 0.03362374737787282,
+    "WER": 0.10538954006980326,
+    "exact_match": 0.0066986757531170135
+  },
+  "dataset_fingerprint": "4b41ded1c3167cfe3b3e286f169bdfbe27f0941ab10a99d8d11f29f421e80647",
+  "split_fingerprint": "acde131a3c54b8b6ac346f764032d226620578709913a38b2f31cbb46a1155e4"
+}

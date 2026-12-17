@@ -1,0 +1,32 @@
+{
+  "base": "/kaggle/input/notebooks/mohamedkamal0/final-model/runs/selected_cleaned_raw_ft/best_model.pt",
+  "mode": "indic",
+  "gpus": 2,
+  "seconds": 12000,
+  "dev": {
+    "base": {
+      "CER": 0.02900693176707146,
+      "WER": 0.0806093243955713,
+      "exact": 0.008928571428571428,
+      "edits": 8771,
+      "chars": 302376,
+      "docs": 224
+    }
+  },
+  "data": {
+    "train": {
+      "docs": 158069,
+      "windows": 1699296,
+      "matched": 1204058
+    },
+    "validation": {
+      "docs": 516,
+      "windows": 5387,
+      "matched": 5387
+    },
+    "blocked_ids": 3850,
+    "test_words": 179439,
+    "seconds": 1024.32
+  },
+  "projected_test_seconds": 859
+}

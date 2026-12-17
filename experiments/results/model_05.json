@@ -1,0 +1,17 @@
+{
+  "documents": 96,
+  "CER": 0.05405590807751672,
+  "WER": 0.12560615020697813,
+  "exact_match": 0.0,
+  "mean_document_CER": 0.049847136745311556,
+  "char_edits": 7880,
+  "ref_chars": 145775,
+  "word_edits": 3186,
+  "ref_words": 25365,
+  "model": "model_05.pt",
+  "sha256": "bd88453dee3172e39ed251fcad5a0f39b2db797a11cd39c3ed8e9fb434e94dbe",
+  "parameters": 25794978,
+  "source_vocab": 206,
+  "target_vocab": 154,
+  "elapsed_seconds": 410.53
+}

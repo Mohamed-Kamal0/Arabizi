@@ -1,0 +1,16 @@
+{
+  "step": 72200,
+  "total_steps": 72200,
+  "epoch": 1,
+  "best_dev_CER": 0.04281086809739921,
+  "finished": true,
+  "hours": 8.882247932553291,
+  "filter_stats": {
+    "loaded": 6214565,
+    "script_filtered": 0,
+    "shifted_semantic_filtered": 888,
+    "panel_id_excluded": 0,
+    "panel_line_excluded": 418,
+    "final": 6213259
+  }
+}

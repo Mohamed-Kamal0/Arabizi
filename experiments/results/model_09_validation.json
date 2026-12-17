@@ -1,0 +1,22 @@
+{
+  "experiment_id": "optimized_cnn_original_ft",
+  "epoch": 4,
+  "decoding_config": {
+    "beam_size": 2,
+    "length_penalty": 0.6,
+    "phonetic_rerank_weight": 0.0
+  },
+  "val_metrics": {
+    "rows": 1024,
+    "char_edits": 163973,
+    "ref_chars": 1972608,
+    "word_edits": 54031,
+    "ref_words": 337322,
+    "exact_matches": 3,
+    "CER": 0.0831249797222763,
+    "WER": 0.16017633003480355,
+    "exact_match": 0.0029296875
+  },
+  "dataset_fingerprint": "0573a16117f9bfb43690ca468421172c35ceb9c64ba6cef755362f1e1a3c83b4",
+  "split_fingerprint": "232231cf7747052e012a1aa1639da5a706c7e622d7e182bd483e1e1c5ace43cf"
+}

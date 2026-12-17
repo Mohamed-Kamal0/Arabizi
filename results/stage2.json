@@ -1,0 +1,17 @@
+{
+  "step": 22925,
+  "total_steps": 22925,
+  "epoch": 0,
+  "best_dev_CER": 0.042439082758561744,
+  "swa_dev_CER": 0.042439082758561744,
+  "finished": true,
+  "hours": 3.0670399765173593,
+  "filter_stats": {
+    "loaded": 6214565,
+    "script_filtered": 0,
+    "shifted_semantic_filtered": 888,
+    "panel_id_excluded": 0,
+    "panel_line_excluded": 418,
+    "final": 6213259
+  }
+}

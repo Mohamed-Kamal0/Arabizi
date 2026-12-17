@@ -1,0 +1,183 @@
+{
+  "metrics": {
+    "documents": 24,
+    "CER": 0.023333333333333334,
+    "WER": 0.08181818181818182,
+    "exact_match": 0.5833333333333334,
+    "mean_document_CER": 0.025124082183228664,
+    "char_edits": 28,
+    "ref_chars": 1200,
+    "word_edits": 18,
+    "ref_words": 220
+  },
+  "examples": [
+    {
+      "ID": "378150",
+      "Franco": "Kedah hn2allal elteklefa 3ala eldawla we n7afez 3ala mawaredna eliqtisadeya.",
+      "reference": "كده هنقلل التكلفة على الدولة ونحافظ على مواردنا الاقتصادية.",
+      "prediction": "كده هنقلل التكلفة على الدولة ونحافظ على مواردنا الاقتصادية.",
+      "edits": 0
+    },
+    {
+      "ID": "432644",
+      "Franco": "tab3an kol elbasheer bet3asab fee mawaaqef mo7adada fee el7aya.",
+      "reference": "طبعًا كل البشر بتعصب في مواقف معينة في الحياة.",
+      "prediction": "طبعاً كل البشر بيتعصبوا في مواقف معينة في الحياة.",
+      "edits": 5
+    },
+    {
+      "ID": "243150",
+      "Franco": "fe sana 1663 etbany Louis Le Vau sowa zera3a bort2an le 2asrar Versaille.",
+      "reference": "في سنة ١٦٦٣ اتبني لويس لو ڤو صوبة زراعة برتقان لقصر فرساي.",
+      "prediction": "في سنة ١٦٦٣ اتبني لويس لو فاو سوى زراعة برتقان لقصر فرساي.",
+      "edits": 5
+    },
+    {
+      "ID": "146205",
+      "Franco": "Betatabe3ha walla mesh men el mothammeen?",
+      "reference": "بتتابعها ولا مش من المهتمين؟",
+      "prediction": "بتتابعها ولا مش من المهتمين؟",
+      "edits": 0
+    },
+    {
+      "ID": "268800",
+      "Franco": "El resala dee 3an magy2 Rabena betetkalem lelly f2ad far2 men 3eeltu.",
+      "reference": "الرسالة دي عن مجيء ربنا بتتكلم للي فقد فرد من عيلته.",
+      "prediction": "الرسالة دي عن مجيء ربنا بتتكلم للي فقد فريق من عيلته.",
+      "edits": 2
+    },
+    {
+      "ID": "5798",
+      "Franco": "B2a ya sayeedi, elnaharda yom momayez gedan!",
+      "reference": "بص يا سيدي، النهاردة يوم مميز جداً!",
+      "prediction": "بص يا سيدي، النهاردة يوم مميز جداً!",
+      "edits": 0
+    },
+    {
+      "ID": "460010",
+      "Franco": "eldmj bytm b2ste5dam teqneya t7leel mwd3'y esmha teqneya t5se7 kreesman.",
+      "reference": "الدمج بيتم باستخدام تقنية تحليل موضوعي اسمها تقنية تصحيح كريسمان.",
+      "prediction": "الدمج بيتم باستخدام تقنية تحليل موضوعي اسمها تقنية تصحيح كريسمان.",
+      "edits": 0
+    },
+    {
+      "ID": "112632",
+      "Franco": "byest5dem b2oh 3shan ysr5 wyz3' , bdl ma ytklem kways?",
+      "reference": "بستخدم بقه عشان يصرخ ويزعق، بدل ما يتكلم كويس؟",
+      "prediction": "بيستخدم بقه عشان يصرخ ويزرع، بدل ما يتكلم كويس؟",
+      "edits": 3
+    },
+    {
+      "ID": "180282",
+      "Franco": "Ya gama3a, elnaharda fe 5abar mohem 3ayez asharkoh ma3akom.",
+      "reference": "يا جماعة، النهاردة في خبر مهم عايز أشاركه معاكم.",
+      "prediction": "يا جماعة، النهاردة في خبر مهم عايز أشاركه معاكم.",
+      "edits": 0
+    },
+    {
+      "ID": "445520",
+      "Franco": "ertibaa2 el mo7'tasar bel ma3'yaar: mo7'tasar finch momken yelbe el ma3'yaar dah",
+      "reference": "ارتباط المشروع بالمعيار: مشروع فينش ممكن يلبي المعيار ده",
+      "prediction": "ارتباط المشروع بالمعيار: مشروع فينش ممكن يلبي المعيار ده",
+      "edits": 0
+    },
+    {
+      "ID": "440527",
+      "Franco": "- Walla ya g3dan, ana sam3t 5abar mohem elnaharda.",
+      "reference": "- والله يا جدعان، أنا سمعت خبر مهم النهاردة.",
+      "prediction": "- والله يا جدعان، أنا سمعت خبر مهم النهاردة.",
+      "edits": 0
+    },
+    {
+      "ID": "240721",
+      "Franco": "Elnaharda 3ayza atklm 3an elzeka2at elmt3ddah.",
+      "reference": "النهارده عايزة اتكلم عن الذكاءات المتعددة.",
+      "prediction": "النهاردة عايزة أتكلم عن الذكاءات المتعددة.",
+      "edits": 2
+    },
+    {
+      "ID": "96814",
+      "Franco": "mn 1817 l7ad 1865, etesta5demt ksagn.",
+      "reference": "من ١٨١٧ لحد ١٨٦٥، اتستخدمت كسجن.",
+      "prediction": "من ١٨١٧ لحد ١٨٦٥، اتستخدمت كسجن.",
+      "edits": 0
+    },
+    {
+      "ID": "470517",
+      "Franco": "dah 5abar 7elw, ya3ny hayb2a fe eh7'tem aktr bel 7okam w talabat-hom.",
+      "reference": "ده خبر حلو، يعني هيبقى فيه اهتمام أكتر بالحكام وطلباتهم.",
+      "prediction": "ده خبر حلو، يعني هيبقى فيه اهتمام أكتر بالحكام وطلباتهم.",
+      "edits": 0
+    },
+    {
+      "ID": "418150",
+      "Franco": "Ya gama3a, dlwa2ty 7ala 7asal 7are2 fe mahal 7adom ganb mostashfa ma3rofa fe el-3eyat.",
+      "reference": "يا جماعة، دلوقت حالاً حصل حريق في محل هدوم جنب مستشفى معروفة في العياط.",
+      "prediction": "يا جماعة، دلوقتي حالاً حصل حريق في محل هدوم جنب مستشفى معروفة في العياط.",
+      "edits": 1
+    },
+    {
+      "ID": "430839",
+      "Franco": "a3da2 elmagles beyente5bo rayes el baladeya ka2ader we mot7adeth rasmy lelmagles.",
+      "reference": "أعضاء المجلس بينتخبوا رئيس البلدية كقائد ومتحدث رسمي للمجلس.",
+      "prediction": "أعضاء المجلس بينتخبوا رئيس البلدية كقادر ومتحدث رسمي للمجلس.",
+      "edits": 2
+    },
+    {
+      "ID": "440000",
+      "Franco": "ta3reef salahyet el e5tebaar howa, hel el e5tebaar bey2ess elly el mafrood ye2esooh?",
+      "reference": "تعريف صلاحية الاختبار هو، هل الاختبار بيقيس اللي المفروض يقيسه؟",
+      "prediction": "تعريف صلاحية الاختبار هو، هل الاختبار بيقيس اللي المفروض يقيسوه؟",
+      "edits": 1
+    },
+    {
+      "ID": "92203",
+      "Franco": "- Eh el akhbar ya Sherine, 3amla eh elnaharda?",
+      "reference": "- إيه الأخبار يا شيرين، عاملة إيه النهاردة؟",
+      "prediction": "- إيه الأخبار يا شيرين، عاملة إيه النهاردة؟",
+      "edits": 0
+    },
+    {
+      "ID": "116437",
+      "Franco": "bs kan el khashab shayfenhom gayeen, w el 3afreet kan karar ye3mel eh.",
+      "reference": "بس كان الخشاب شايفهم جايين، والعفريت كان قرر يعمل إيه.",
+      "prediction": "بس كان الخشب شايفينهم جايين، والعفريت كان قرر يعمل إيه.",
+      "edits": 3
+    },
+    {
+      "ID": "335203",
+      "Franco": "ana sam3et kman en el reyah hatb2a nashta shwaya, ya3ny hatb2a el agw2a a7san shwaya.",
+      "reference": "أنا سمعت كمان إن الرياح هتبقى نشطة شوية، يعني هتبقى الأجواء أحسن شوية.",
+      "prediction": "أنا سمعت كمان إن الرياح هتبقى نشطة شوية، يعني هتبقى الأجواء أحسن شوية.",
+      "edits": 0
+    },
+    {
+      "ID": "281356",
+      "Franco": "Ba2a da kalam yet3'amel ya g3'daan?",
+      "reference": "بقى ده كلام يتعمل يا جدعان؟",
+      "prediction": "بقى ده كلام يتعمل يا جدعان؟",
+      "edits": 0
+    },
+    {
+      "ID": "272876",
+      "Franco": "ya3ny eh elly y5aleehom yefadloo 3ayshen ba3d ma shafoo om el2elah?",
+      "reference": "يعني إيه اللي يخليهم يفضلوا عايشين بعد ما شافوا أم الإله؟",
+      "prediction": "يعني إيه اللي يخليهم يفضلوا عايشين بعد ما شافوا أم الإله؟",
+      "edits": 0
+    },
+    {
+      "ID": "90075",
+      "Franco": "Ana kent khaifa 3ala mawdoo3 el khobz dah, bas el 7amdolelah tal3 fe ta7assen.",
+      "reference": "أنا كنت خايفة على موضوع الخبز ده، بس الحمد لله طلع في تحسن.",
+      "prediction": "أنا كنت خايفة على موضوع الخبز ده، بس الحمد لله طلع في تحسن.",
+      "edits": 0
+    },
+    {
+      "ID": "138543",
+      "Franco": "Benwafar lehom akl motaghedy, beet, w lebs.",
+      "reference": "بنوفرلهم أكل مغذي، وبيت ولبس.",
+      "prediction": "بنوفر لهم أكل متغذي، بيت، ولبس.",
+      "edits": 4
+    }
+  ]
+}

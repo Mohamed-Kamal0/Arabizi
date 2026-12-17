@@ -1,0 +1,360 @@
+{
+  "schema": 10,
+  "checkpoint_steps": {
+    "rare": {
+      "step": 19257,
+      "updates": 19257,
+      "nll": 0.05358922581139216,
+      "seconds": 6084.54,
+      "base_nll": 0.06532127784039499
+    },
+    "matched": {
+      "step": 15653,
+      "updates": 15653,
+      "nll": 0.05718932349059054,
+      "seconds": 4867.26,
+      "base_nll": 0.06532127784039499
+    }
+  },
+  "base": {
+    "CER": 0.02900693176707146,
+    "WER": 0.0806093243955713,
+    "exact": 0.008928571428571428,
+    "edits": 8771,
+    "chars": 302376,
+    "docs": 224
+  },
+  "best": "r00_mean_packed",
+  "best_CER": 0.028176839431700927,
+  "rounds": [
+    {
+      "round": "r00",
+      "candidates": {
+        "r00_mean": {
+          "CER": 0.028828346165039553,
+          "WER": 0.07964901709723582,
+          "exact": 0.008928571428571428,
+          "edits": 8717,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "mean",
+          "time": 50.03
+        },
+        "r00_rare": {
+          "CER": 0.02876551049025055,
+          "WER": 0.0795548693228892,
+          "exact": 0.008928571428571428,
+          "edits": 8698,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "rare",
+          "time": 35.02
+        },
+        "r00_matched": {
+          "CER": 0.028705981956239912,
+          "WER": 0.0796301875423665,
+          "exact": 0.008928571428571428,
+          "edits": 8680,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "matched",
+          "time": 35.52
+        },
+        "r00_mean_packed": {
+          "CER": 0.028176839431700927,
+          "WER": 0.07825563003690593,
+          "exact": 0.004464285714285714,
+          "edits": 8520,
+          "chars": 302376,
+          "docs": 224,
+          "packed": true,
+          "checkpoint": "mean",
+          "time": 42.52
+        }
+      },
+      "winner": "r00_mean_packed",
+      "completed": true,
+      "file": "submission_r00_mean_packed.csv",
+      "rows": 5668,
+      "sha256": "9d9c472102893ccb765e665e4973c6c7a8c9da539dce45cf87eb0807915755c9",
+      "decode_seconds": 944.04,
+      "changed": 4455
+    },
+    {
+      "round": "r01",
+      "candidates": {
+        "r01_mean": {
+          "CER": 0.02876881763102892,
+          "WER": 0.07951721021315056,
+          "exact": 0.008928571428571428,
+          "edits": 8699,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "mean",
+          "time": 38.53
+        },
+        "r01_rare": {
+          "CER": 0.02856377490277006,
+          "WER": 0.0794607215485426,
+          "exact": 0.008928571428571428,
+          "edits": 8637,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "rare",
+          "time": 39.02
+        },
+        "r01_matched": {
+          "CER": 0.028874646135936714,
+          "WER": 0.0798749717556677,
+          "exact": 0.008928571428571428,
+          "edits": 8731,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "matched",
+          "time": 38.52
+        }
+      },
+      "winner": "r01_rare",
+      "completed": true
+    },
+    {
+      "round": "r02",
+      "candidates": {
+        "r02_mean_packed": {
+          "CER": 0.028223139402598088,
+          "WER": 0.07857573246968441,
+          "exact": 0.004464285714285714,
+          "edits": 8534,
+          "chars": 302376,
+          "docs": 224,
+          "packed": true,
+          "checkpoint": "mean",
+          "time": 43.52
+        },
+        "r02_rare": {
+          "CER": 0.028507553509537795,
+          "WER": 0.07936657377419598,
+          "exact": 0.008928571428571428,
+          "edits": 8620,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "rare",
+          "time": 36.02
+        },
+        "r02_matched": {
+          "CER": 0.02889118183982856,
+          "WER": 0.08000677863975296,
+          "exact": 0.008928571428571428,
+          "edits": 8736,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "matched",
+          "time": 36.02
+        },
+        "r02_mean": {
+          "CER": 0.02866960340767786,
+          "WER": 0.07970550576184379,
+          "exact": 0.008928571428571428,
+          "edits": 8669,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "mean",
+          "time": 36.52
+        },
+        "r02_rare_packed": {
+          "CER": 0.028292589358943833,
+          "WER": 0.078726368908639,
+          "exact": 0.004464285714285714,
+          "edits": 8555,
+          "chars": 302376,
+          "docs": 224,
+          "packed": true,
+          "checkpoint": "rare",
+          "time": 43.52
+        },
+        "r02_matched_packed": {
+          "CER": 0.028269439373495252,
+          "WER": 0.078726368908639,
+          "exact": 0.004464285714285714,
+          "edits": 8548,
+          "chars": 302376,
+          "docs": 224,
+          "packed": true,
+          "checkpoint": "matched",
+          "time": 43.52
+        }
+      },
+      "winner": "r02_mean_packed",
+      "completed": true
+    },
+    {
+      "round": "r03",
+      "candidates": {
+        "r03_mean_packed": {
+          "CER": 0.028183453713257665,
+          "WER": 0.07844392558559915,
+          "exact": 0.004464285714285714,
+          "edits": 8522,
+          "chars": 302376,
+          "docs": 224,
+          "packed": true,
+          "checkpoint": "mean",
+          "time": 43.02
+        },
+        "r03_rare": {
+          "CER": 0.028672910548456228,
+          "WER": 0.07979965353619041,
+          "exact": 0.008928571428571428,
+          "edits": 8670,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "rare",
+          "time": 37.02
+        },
+        "r03_matched": {
+          "CER": 0.028656374844564382,
+          "WER": 0.07981848309105972,
+          "exact": 0.008928571428571428,
+          "edits": 8665,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "matched",
+          "time": 37.02
+        },
+        "r03_mean": {
+          "CER": 0.028821731883482814,
+          "WER": 0.07995028997514499,
+          "exact": 0.008928571428571428,
+          "edits": 8715,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "mean",
+          "time": 37.02
+        },
+        "r03_rare_packed": {
+          "CER": 0.028332275048284256,
+          "WER": 0.07885817579272426,
+          "exact": 0.004464285714285714,
+          "edits": 8567,
+          "chars": 302376,
+          "docs": 224,
+          "packed": true,
+          "checkpoint": "rare",
+          "time": 44.02
+        },
+        "r03_matched_packed": {
+          "CER": 0.028246289388046672,
+          "WER": 0.07863222113429238,
+          "exact": 0.004464285714285714,
+          "edits": 8541,
+          "chars": 302376,
+          "docs": 224,
+          "packed": true,
+          "checkpoint": "matched",
+          "time": 44.02
+        }
+      },
+      "winner": "r03_mean_packed",
+      "completed": true
+    },
+    {
+      "round": "r04",
+      "candidates": {
+        "r04_mean_packed": {
+          "CER": 0.028242982247268303,
+          "WER": 0.07866988024403103,
+          "exact": 0.004464285714285714,
+          "edits": 8540,
+          "chars": 302376,
+          "docs": 224,
+          "packed": true,
+          "checkpoint": "mean",
+          "time": 43.52
+        },
+        "r04_rare": {
+          "CER": 0.028696060533904808,
+          "WER": 0.07964901709723582,
+          "exact": 0.008928571428571428,
+          "edits": 8677,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "rare",
+          "time": 36.02
+        },
+        "r04_matched": {
+          "CER": 0.028722517660131758,
+          "WER": 0.08002560819462227,
+          "exact": 0.008928571428571428,
+          "edits": 8685,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "matched",
+          "time": 36.52
+        },
+        "r04_mean": {
+          "CER": 0.028825039024261184,
+          "WER": 0.07991263086540634,
+          "exact": 0.008928571428571428,
+          "edits": 8716,
+          "chars": 302376,
+          "docs": 224,
+          "packed": false,
+          "checkpoint": "mean",
+          "time": 36.52
+        },
+        "r04_rare_packed": {
+          "CER": 0.028299203640500568,
+          "WER": 0.07895232356707088,
+          "exact": 0.004464285714285714,
+          "edits": 8557,
+          "chars": 302376,
+          "docs": 224,
+          "packed": true,
+          "checkpoint": "rare",
+          "time": 43.52
+        },
+        "r04_matched_packed": {
+          "CER": 0.028249596528825038,
+          "WER": 0.07878285757324696,
+          "exact": 0.004464285714285714,
+          "edits": 8542,
+          "chars": 302376,
+          "docs": 224,
+          "packed": true,
+          "checkpoint": "matched",
+          "time": 43.52
+        }
+      },
+      "winner": "r04_mean_packed",
+      "completed": true
+    }
+  ],
+  "predictions": 5668,
+  "digit_mode": "indic",
+  "training_cache": {
+    "train.bin": 616012,
+    "validation.bin": 5191
+  },
+  "submission_sha256": "9d9c472102893ccb765e665e4973c6c7a8c9da539dce45cf87eb0807915755c9",
+  "elapsed_seconds": 6149.56,
+  "eval_seconds": 41.2,
+  "pass_seconds": 944.04,
+  "best_recovered_CER": 0.028176839431700927,
+  "best_recovered": "r00_mean_packed",
+  "recovery_complete": true,
+  "devices": 2
+}

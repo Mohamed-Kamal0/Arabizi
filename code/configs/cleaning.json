@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "val_docs": 120,
+  "test_docs": 120,
+  "sample_fraction": 1.0,
+  "doc_segment_cap": 0,
+  "max_segment_len": 300,
+  "max_raw_docs": null,
+  "shard_docs": 128,
+  "oof_folds": 3,
+  "max_seeds_per_fold": 15000,
+  "workers": 4,
+  "lowercase_source": false,
+  "strip_sporadic_harakaat": true,
+  "strip_all_diacritics": false,
+  "enable_repair": false,
+  "min_repair_votes": 5,
+  "min_repair_majority": 0.96,
+  "repair_min_rescore": 0.82,
+  "gold_threshold": 0.88,
+  "silver_threshold": 0.72,
+  "bronze_threshold": 0.55
+}

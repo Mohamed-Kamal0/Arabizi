@@ -1,0 +1,20 @@
+# Model checkpoints (over/near GitHub's 100 MB limit)
+*.pt
+
+# Generated evaluation / prediction outputs
+runs/
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
