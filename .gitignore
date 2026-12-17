@@ -1,5 +1,6 @@
 # Model checkpoints (over/near GitHub's 100 MB limit)
 *.pt
+!models/best_model.pt
 
 # Generated evaluation / prediction outputs
 runs/
